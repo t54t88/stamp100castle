@@ -4,6 +4,9 @@ title: 更新履歴
 lang: ja
 ja_url: /changelog/
 en_url: /en/changelog/
+ko_url: /ko/changelog/
+zh_hans_url: /zh-hans/changelog/
+zh_hant_url: /zh-hant/changelog/
 include_in_header: true
 ---
 
@@ -38,7 +41,35 @@ ________
 <br> -->
 
 ### `Latest`
-# **Version 3.4**
+# **Version 3.6**
+
+近くの城の表示と、韓国語・中国語に対応しました。
+
+#### 新機能
+
+- 城の詳細ページに、50km以内にある城を近い順に表示（直線距離）
+- 近くの城への経路を地図アプリで開ける（Google マップがあれば Google マップで開きます）
+- 韓国語・中国語（簡体字・繁体字）に対応
+
+#### 機能改善
+
+- Android 14 以下でも画面の端まで表示するように改善
+
+### **Version 3.5**
+
+折りたたみ端末・タブレットに対応しました。
+
+#### 新機能
+
+- 画面幅に合わせてレイアウトを調整
+- 広い画面では左側にタブを表示
+
+#### 機能改善
+
+- 横向き表示のレイアウトを改善
+- 各種レイアウトの調整
+
+### **Version 3.4**
 
 英語表示に対応しました。
 

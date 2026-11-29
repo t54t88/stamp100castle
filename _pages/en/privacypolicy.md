@@ -4,6 +4,9 @@ title: Privacy Policy
 lang: en
 ja_url: /privacypolicy/
 en_url: /en/privacypolicy/
+ko_url: /ko/privacypolicy/
+zh_hans_url: /zh-hans/privacypolicy/
+zh_hant_url: /zh-hant/privacypolicy/
 include_in_header: false
 ---
 

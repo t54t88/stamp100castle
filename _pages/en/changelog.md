@@ -4,6 +4,9 @@ title: What's New
 lang: en
 ja_url: /changelog/
 en_url: /en/changelog/
+ko_url: /ko/changelog/
+zh_hans_url: /zh-hans/changelog/
+zh_hant_url: /zh-hant/changelog/
 include_in_header: true
 ---
 
@@ -12,7 +15,35 @@ include_in_header: true
 <br>
 
 ### `Latest`
-# **Version 3.4**
+# **Version 3.6**
+
+Nearby castles, plus Korean and Chinese support.
+
+#### New Features
+
+- Each castle's detail page shows castles within 50 km, nearest first (straight-line distance)
+- Open directions to a nearby castle in your map app (Google Maps when installed)
+- Now available in Korean and Chinese (Simplified and Traditional)
+
+#### Improvements
+
+- Edge-to-edge display on Android 14 and earlier
+
+### **Version 3.5**
+
+Added support for foldables and tablets.
+
+#### New Features
+
+- Layouts adapt to the screen width
+- Tabs move to the left side on wide screens
+
+#### Improvements
+
+- Improved layouts in landscape
+- Various layout adjustments
+
+### **Version 3.4**
 
 Added English language support.
 

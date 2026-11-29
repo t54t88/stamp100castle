@@ -1,6 +1,7 @@
 # Translations for each language.
 # Accessed in templates via:  {% assign t = site.data.i18n[lang] %}
-# Japanese pages live at "/" and English pages at "/en/".
+# Japanese pages live at "/", English at "/en/", Korean at "/ko/",
+# Simplified Chinese at "/zh-hans/" and Traditional Chinese at "/zh-hant/".
 
 ja:
   html_lang: ja
@@ -16,14 +17,20 @@ ja:
   footer_in: in
   features:
     - title: とてもシンプル
-      description: スタンプラリーの状況を管理するだけに特化したシンプルなアプリです
+      description: スタンプラリーの状況を管理するだけに特化したシンプルなアプリです。100名城・続100名城の200城に対応
       fontawesome_icon_name: stamp
-    - title: 100名城の情報もここに集約
+    - title: 城の情報もここに集約
       description: 城の詳細画面からは、スタンプ設置場所や所在地などの情報を簡単に得ることができます
       fontawesome_icon_name: lightbulb
     - title: かんたんに記録ができる
       description: スタンプの記録は簡単3ステップで複雑な操作はいりません
       fontawesome_icon_name: pen-nib
+    - title: 写真で思い出を残す
+      description: 1城につき写真を5枚まで登録。登城記録や達成状況を画像にして SNS などで共有できます
+      fontawesome_icon_name: camera
+    - title: 近くの城がわかる
+      description: 城の詳細画面に、50km以内にある城を近い順に表示。地図アプリで経路もすぐに開けます
+      fontawesome_icon_name: route
     - title: 地図で進捗をひとめで確認
       description: 日本地図上で都道府県ごとの達成状況が色分けで見えるから、次に行く場所も決めやすい
       fontawesome_icon_name: map-location-dot
@@ -31,8 +38,11 @@ ja:
       description: 全体・地域別の達成率をグラフで表示。どこまで巡ったかが一目でわかります
       fontawesome_icon_name: chart-pie
     - title: データをバックアップ
-      description: 大切な訪問記録や写真をクラウドに保存できるから、機種変更のときも安心です
+      description: 大切な訪問記録や写真をクラウドに保存できるから、機種変更のときも安心。iOS と Android の間でも移せます
       fontawesome_icon_name: cloud-arrow-up
+    - title: 5言語・大きな画面に対応
+      description: 日本語・英語・韓国語・中国語（簡体字・繁体字）で使えます。折りたたみ端末やタブレットにも対応
+      fontawesome_icon_name: language
 
 en:
   html_lang: en-us
@@ -48,27 +58,183 @@ en:
   footer_in: in
   features:
     - title: Refreshingly Simple
-      description: A focused app built solely for tracking your castle stamp rally progress
+      description: A focused app built solely for tracking your castle stamp rally progress, covering all 200 of the 100 Great Castles and the Next 100
       fontawesome_icon_name: stamp
     - title: All Castle Info in One Place
-      description: From each castle's detail screen, easily find stamp locations, addresses, and other useful information
+      description: "From each castle's detail screen, easily find stamp locations, addresses, and other useful information"
       fontawesome_icon_name: lightbulb
     - title: Easy Record Keeping
       description: Logging a stamp takes just three simple steps — no complicated operations required
       fontawesome_icon_name: pen-nib
+    - title: Keep Memories with Photos
+      description: Add up to 5 photos per castle, and turn your visit records or progress into images to share on social media
+      fontawesome_icon_name: camera
+    - title: Find Nearby Castles
+      description: "Each castle's detail screen lists castles within 50 km, nearest first, and opens directions in your map app"
+      fontawesome_icon_name: route
     - title: Progress at a Glance on the Map
       description: See your achievement color-coded by prefecture on a map of Japan, making it easy to decide where to go next
       fontawesome_icon_name: map-location-dot
     - title: Visualize Your Progress
-      description: View overall and regional completion rates as charts, so you can see how far you've traveled at a glance
+      description: "View overall and regional completion rates as charts, so you can see how far you've traveled at a glance"
       fontawesome_icon_name: chart-pie
     - title: Back Up Your Data
-      description: Save your precious visit records and photos to the cloud, so you're covered even when you switch devices
+      description: "Save your precious visit records and photos to the cloud, so you're covered when you switch devices — even between iOS and Android"
       fontawesome_icon_name: cloud-arrow-up
+    - title: 5 Languages, Big Screens Too
+      description: Available in Japanese, English, Korean, and Chinese (Simplified and Traditional), with layouts for foldables and tablets
+      fontawesome_icon_name: language
 
-# UI strings shared by the language switcher
+ko:
+  html_lang: ko
+  ios_app_country: kr
+  page_title: "일본 100명성 스탬프 관리 — 스탬프 랠리 기록 앱"
+  app_name: 일본 100명성 스탬프 관리
+  app_price: 무료
+  app_description: 일본 100명성 & 속 100명성 스탬프 랠리 진행 상황을 간편하게 관리
+  screenshot: assets/screenshot/screenshot_ko.png
+  appstore_link: https://apps.apple.com/kr/app/id6670339907
+  playstore_link: https://play.google.com/store/apps/details?id=com.tsuka54lab.hyakumeijo&hl=ko
+  footer_made_by: Made by
+  footer_in: in
+  features:
+    - title: 아주 간단
+      description: 스탬프 랠리 현황 관리에만 집중한 심플한 앱입니다. 100명성과 속 100명성, 총 200개 성을 지원합니다
+      fontawesome_icon_name: stamp
+    - title: 성 정보도 한곳에
+      description: 성 상세 화면에서 스탬프 설치 장소와 주소 등의 정보를 간편하게 확인할 수 있습니다
+      fontawesome_icon_name: lightbulb
+    - title: 간편한 기록
+      description: 스탬프 기록은 간단한 3단계. 복잡한 조작이 필요 없습니다
+      fontawesome_icon_name: pen-nib
+    - title: 사진으로 추억을 남기기
+      description: 성마다 사진을 5장까지 등록할 수 있고, 방문 기록과 달성 현황을 이미지로 만들어 SNS 등에 공유할 수 있습니다
+      fontawesome_icon_name: camera
+    - title: 가까운 성 찾기
+      description: 성 상세 화면에 50km 이내의 성을 가까운 순서로 표시합니다. 지도 앱으로 경로도 바로 열 수 있습니다
+      fontawesome_icon_name: route
+    - title: 지도로 진행 상황을 한눈에
+      description: 일본 지도에서 도도부현별 달성 현황을 색으로 구분해 보여 주므로 다음 목적지를 정하기 쉽습니다
+      fontawesome_icon_name: map-location-dot
+    - title: 진행 상황 시각화
+      description: 전체 및 지역별 달성률을 그래프로 표시해 어디까지 둘러봤는지 한눈에 알 수 있습니다
+      fontawesome_icon_name: chart-pie
+    - title: 데이터 백업
+      description: 소중한 방문 기록과 사진을 클라우드에 저장할 수 있어 기기를 바꿀 때도 안심입니다. iOS와 Android 사이에서도 옮길 수 있습니다
+      fontawesome_icon_name: cloud-arrow-up
+    - title: 5개 언어와 큰 화면 지원
+      description: 일본어, 영어, 한국어, 중국어(간체·번체)로 사용할 수 있습니다. 폴더블 기기와 태블릿도 지원합니다
+      fontawesome_icon_name: language
+
+zh-hans:
+  html_lang: zh-Hans
+  ios_app_country: tw
+  page_title: "日本100名城 集章管理 — 集章记录应用"
+  app_name: 日本100名城 集章管理
+  app_price: 免费
+  app_description: 轻松管理日本100名城＆续日本100名城集章活动的进度
+  screenshot: assets/screenshot/screenshot_zh-hans.png
+  appstore_link: https://apps.apple.com/app/id6670339907
+  playstore_link: https://play.google.com/store/apps/details?id=com.tsuka54lab.hyakumeijo&hl=zh-CN
+  footer_made_by: Made by
+  footer_in: in
+  features:
+    - title: 简单易用
+      description: 一款专注于管理集章进度的简洁应用，支持日本100名城与续100名城共200座城
+      fontawesome_icon_name: stamp
+    - title: 名城信息一应俱全
+      description: 在城的详情页面即可轻松查看印章放置地点、地址等信息
+      fontawesome_icon_name: lightbulb
+    - title: 轻松记录
+      description: 只需简单3步即可记录印章，无需复杂操作
+      fontawesome_icon_name: pen-nib
+    - title: 用照片留住回忆
+      description: 每座城最多可登记5张照片，还能将到访记录和完成情况生成图片，分享到社交平台
+      fontawesome_icon_name: camera
+    - title: 查找附近的城
+      description: 城的详情页面按由近到远显示50公里以内的城，还可在地图应用中直接打开路线
+      fontawesome_icon_name: route
+    - title: 在地图上一目了然
+      description: 在日本地图上按都道府县以颜色显示完成情况，方便决定下一个目的地
+      fontawesome_icon_name: map-location-dot
+    - title: 进度可视化
+      description: 以图表显示整体及各地区的完成率，走了多少一看便知
+      fontawesome_icon_name: chart-pie
+    - title: 数据备份
+      description: 可将珍贵的到访记录和照片保存到云端，更换手机时也能放心，iOS 与 Android 之间也能迁移
+      fontawesome_icon_name: cloud-arrow-up
+    - title: 支持5种语言与大屏幕
+      description: 支持日语、英语、韩语、中文（简体・繁体），也适配折叠屏手机和平板
+      fontawesome_icon_name: language
+
+zh-hant:
+  html_lang: zh-Hant
+  ios_app_country: tw
+  page_title: "日本100名城 集章管理 — 集章記錄 App"
+  app_name: 日本100名城 集章管理
+  app_price: 免費
+  app_description: 輕鬆管理日本100名城＆續日本100名城集章活動的進度
+  screenshot: assets/screenshot/screenshot_zh-hant.png
+  appstore_link: https://apps.apple.com/tw/app/id6670339907
+  playstore_link: https://play.google.com/store/apps/details?id=com.tsuka54lab.hyakumeijo&hl=zh-TW
+  footer_made_by: Made by
+  footer_in: in
+  features:
+    - title: 簡單好用
+      description: 一款專注於管理集章進度的簡潔 App，支援日本100名城與續100名城共200座城
+      fontawesome_icon_name: stamp
+    - title: 名城資訊一應俱全
+      description: 在城的詳細頁面即可輕鬆查看印章放置地點、地址等資訊
+      fontawesome_icon_name: lightbulb
+    - title: 輕鬆記錄
+      description: 只需簡單 3 個步驟即可記錄印章，無需複雜操作
+      fontawesome_icon_name: pen-nib
+    - title: 用照片留住回憶
+      description: 每座城最多可登錄 5 張照片，還能將造訪紀錄和完成情況製成圖片，分享到社群平台
+      fontawesome_icon_name: camera
+    - title: 查找附近的城
+      description: 城的詳細頁面依由近到遠顯示 50 公里以內的城，還可在地圖 App 中直接開啟路線
+      fontawesome_icon_name: route
+    - title: 在地圖上一目了然
+      description: 在日本地圖上依都道府縣以顏色顯示完成情況，方便決定下一個目的地
+      fontawesome_icon_name: map-location-dot
+    - title: 進度視覺化
+      description: 以圖表顯示整體及各地區的完成率，走了多少一看便知
+      fontawesome_icon_name: chart-pie
+    - title: 資料備份
+      description: 可將珍貴的造訪紀錄和照片儲存到雲端，換手機時也能安心，iOS 與 Android 之間也能轉移
+      fontawesome_icon_name: cloud-arrow-up
+    - title: 支援5種語言與大螢幕
+      description: 支援日語、英語、韓語、中文（簡體・繁體），也適用於摺疊手機和平板
+      fontawesome_icon_name: language
+
+# UI strings shared by the language switcher.
+# url_key is the front matter key that holds the same page in that language
+# (falls back to the language's top page when a page does not set it).
 nav:
-  ja_short: "JP"
-  ja_label: "日本語"
-  en_short: "EN"
-  en_label: "English"
+  languages:
+    - code: ja
+      short: "JP"
+      label: "日本語"
+      home: /
+      url_key: ja_url
+    - code: en
+      short: "EN"
+      label: "English"
+      home: /en/
+      url_key: en_url
+    - code: ko
+      short: "KO"
+      label: "한국어"
+      home: /ko/
+      url_key: ko_url
+    - code: zh-hans
+      short: "简"
+      label: "简体中文"
+      home: /zh-hans/
+      url_key: zh_hans_url
+    - code: zh-hant
+      short: "繁"
+      label: "繁體中文"
+      home: /zh-hant/
+      url_key: zh_hant_url
